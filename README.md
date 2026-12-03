@@ -39,4 +39,4 @@ Visualization of monthly solar gains, monthly cooling electricity consumption, a
     └── figures/
 ```
 
-The Python scripts are portable versions of the supplied Colab scripts. They keep the supplied numerical values and plotting logic, save PNG, PDF, and SVG figures into their local `figures/` folders, and omit Colab-only download commands. The notebooks retain the supplied notebook code; saved cell outputs are cleared because the exported figures are included separately.
+The Python scripts are portable versions of the supplied Colab scripts. They keep the supplied numerical values and plotting logic, save PNG, PDF, and SVG figures into their local `figures/` folders, and omit Colab-only download commands. The notebooks are clean, runnable Jupyter versions built from the portable plotting scripts. Each keeps the plotting code in a main code cell; saved outputs are omitted because the figures are included separately.
