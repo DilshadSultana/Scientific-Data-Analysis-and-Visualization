@@ -1,25 +1,42 @@
 # Scientific Data Analysis & Visualization
 
-Python · Energy Engineering · Research
+Python-based visualization work supporting two engineering research areas: biodiesel process parameters and building energy performance.
 
-This repository brings together two research-related data visualization projects.
+## Biodiesel Process-Parameter Analysis
 
-## Biodiesel Research
-Experimental Research · Fuel Characterization
+Comparative visualization of biodiesel yield for KOH and NaOH catalyst cases across methanol-to-oil molar ratio, catalyst concentration, reaction temperature, reaction time, and Mahogany–Castor blend ratio.
 
-- [Python script](biodiesel-analysis/biodiesel.py)
-- [Google Colab notebook](biodiesel-analysis/biodiesel.ipynb)
-- [Figures](biodiesel-analysis/figures/)
-- [Project overview](biodiesel-analysis/README.md)
+![Biodiesel yield by methanol-to-oil molar ratio](biodiesel-analysis/figures/biodiesel_yield_right_style.svg)
+
+**Files:** [`biodiesel.py`](biodiesel-analysis/biodiesel.py) · [`biodiesel.ipynb`](biodiesel-analysis/biodiesel.ipynb) · [figures](biodiesel-analysis/figures/)
+
+[Project details](biodiesel-analysis/README.md)
 
 ## Building Energy Performance
-Energy Simulation · DesignBuilder · Conference Research
 
-- [Python script](building-energy-analysis/design_builder.py)
-- [Google Colab notebook](building-energy-analysis/design_builder.ipynb)
-- [Figures](building-energy-analysis/figures/)
-- [Project overview](building-energy-analysis/README.md)
+Visualization of monthly solar gains, monthly cooling electricity consumption, annual cooling electricity consumption, and cooling-energy savings across single, double, and aerogel-integrated double glazing configurations.
 
-## Notes
+![Annual cooling electricity by glazing configuration](building-energy-analysis/figures/Annual_Cooling_Electricity.svg)
 
-The biodiesel source identifies its blend dataset as Mahogany–Castor. It is separate from the Jojoba–Sesbania work described in another research paper. The supplied source files contain embedded numerical values; separate raw datasets and DesignBuilder model exports were not included.
+**Files:** [`design_builder.py`](building-energy-analysis/design_builder.py) · [`design_builder.ipynb`](building-energy-analysis/design_builder.ipynb) · [figures](building-energy-analysis/figures/)
+
+[Project details](building-energy-analysis/README.md)
+
+## Repository layout
+
+```text
+.
+├── README.md
+├── biodiesel-analysis/
+│   ├── README.md
+│   ├── biodiesel.py
+│   ├── biodiesel.ipynb
+│   └── figures/
+└── building-energy-analysis/
+    ├── README.md
+    ├── design_builder.py
+    ├── design_builder.ipynb
+    └── figures/
+```
+
+The Python scripts are portable versions of the supplied Colab scripts. They keep the supplied numerical values and plotting logic, save PNG, PDF, and SVG figures into their local `figures/` folders, and omit Colab-only download commands. The notebooks retain the supplied notebook code; saved cell outputs are cleared because the exported figures are included separately.
