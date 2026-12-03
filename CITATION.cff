@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the repository and the relevant underlying research."
+title: "Scientific Data Analysis and Visualization"
+type: software
+authors:
+  - family-names: Sultana
+    given-names: Dilshad
+repository-code: "https://github.com/DilshadSultana/Scientific-Data-Analysis-and-Visualization"
