@@ -1,20 +1,25 @@
 # Scientific Data Analysis & Visualization
 
-A curated index for two engineering data-visualization projects: biodiesel process parameters and building energy performance.
+Python · Energy Engineering · Research
 
-## Projects
+This repository brings together two research-related data visualization projects.
 
-- **[Biodiesel process-parameter visualization](biodiesel-analysis/README.md)** — KOH/NaOH yield comparisons across methanol-to-oil ratio, catalyst concentration, reaction temperature, reaction time, and Mahogany–Castor blend ratio.
-- **[Building energy performance visualization](building-energy-analysis/README.md)** — monthly solar gains, monthly and annual cooling electricity, and cooling-energy savings across three glazing configurations.
+## Biodiesel Research
+Experimental Research · Fuel Characterization
 
-## Data provenance and limitations
+- [Python script](biodiesel-analysis/biodiesel.py)
+- [Google Colab notebook](biodiesel-analysis/biodiesel.ipynb)
+- [Figures](biodiesel-analysis/figures/)
+- [Project overview](biodiesel-analysis/README.md)
 
-The uploaded biodiesel source labels its blend dataset **Mahogany–Castor**. It is not identified as the Jojoba–Sesbania dataset from a separate paper. The supplied files contain numerical values embedded in Python/Colab source; separate raw experimental data and the DesignBuilder model/export files were not included. Visualizations based on these values do not independently validate experimental measurements or simulation results.
+## Building Energy Performance
+Energy Simulation · DesignBuilder · Conference Research
 
-## Repository status
+- [Python script](building-energy-analysis/design_builder.py)
+- [Google Colab notebook](building-energy-analysis/design_builder.ipynb)
+- [Figures](building-energy-analysis/figures/)
+- [Project overview](building-energy-analysis/README.md)
 
-This repository currently contains project documentation and reproducibility metadata. The original Python scripts, notebooks, and generated figure files are not yet committed here; the uploaded source archive is the basis for preparing those materials.
+## Notes
 
-## Citation and reuse
-
-See [CITATION.cff](CITATION.cff). No license is declared; please contact the repository owner before reusing code or figures.
+The biodiesel source identifies its blend dataset as Mahogany–Castor. It is separate from the Jojoba–Sesbania work described in another research paper. The supplied source files contain embedded numerical values; separate raw datasets and DesignBuilder model exports were not included.
