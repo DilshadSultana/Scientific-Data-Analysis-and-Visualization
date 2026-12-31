@@ -1,6 +1,6 @@
 # Scientific Data Analysis & Visualization
 
-Python-based visualization work supporting two engineering research areas: biodiesel process parameters and building energy performance.
+Python plotting exercises using supplied numerical values for two engineering topics: biodiesel process parameters and building energy performance. The repository contains visualization scripts and figures; it does not contain the underlying biodiesel experimental records or DesignBuilder project files.
 
 ## Biodiesel Process-Parameter Analysis
 
